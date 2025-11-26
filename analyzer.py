@@ -1,3 +1,4 @@
+
 import json
 def load_students():
     with open("students.json", "r") as file:
@@ -44,4 +45,15 @@ def main():
             print("Invalid choice. Try again.")
 
 main()
+def list_students(students):
+    if not students:
+        print("No students found.")
+        return
+
+    print("\n--- Student List ---")
+    for s in students:
+        print(f"{s['name']} - {s['score']}")
+4. List All Students
+elif choice == "4":
+    list_students(students)
 
